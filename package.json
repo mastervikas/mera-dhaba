@@ -1,0 +1,27 @@
+{
+  "name": "table-manager-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env --env-file-if-exists=.env src/index.ts",
+    "dev": "node --watch --env-file-if-exists=../.env --env-file-if-exists=.env src/index.ts",
+    "demo": "node scripts/demo.ts",
+    "check": "tsc",
+    "test": "node --test test/*.test.ts",
+    "shared": "cp ../frontend/src/shared/*.ts src/shared/"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "@types/express": "^5.0.6",
+    "mongodb-memory-server": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
